@@ -12,3 +12,5 @@ Pages
 - créer fiche acteur avec infos
 
 mettre à jour le read me en fonction du projet
+
+Utilisation de Bootstrap, Sass
